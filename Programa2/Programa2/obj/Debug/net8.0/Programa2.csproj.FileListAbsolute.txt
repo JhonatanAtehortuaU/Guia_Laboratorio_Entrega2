@@ -1,0 +1,14 @@
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\bin\Debug\net8.0\Programa2.exe
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\bin\Debug\net8.0\Programa2.deps.json
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\bin\Debug\net8.0\Programa2.runtimeconfig.json
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\bin\Debug\net8.0\Programa2.dll
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\bin\Debug\net8.0\Programa2.pdb
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.AssemblyInfoInputs.cache
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.AssemblyInfo.cs
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.csproj.CoreCompileInputs.cache
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.dll
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\refint\Programa2.dll
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.pdb
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\Programa2.genruntimeconfig.cache
+C:\Proyectos\Universidad\C++\Entregas\Num2\Programa2\Programa2\obj\Debug\net8.0\ref\Programa2.dll

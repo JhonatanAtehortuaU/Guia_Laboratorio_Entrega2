@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\Universidad\\C\u002B\u002B\\Entregas\\Num2\\Programa2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB2F898A-B920-44FA-ACBD-956CD4C561C2}|Programa2\\Programa2.csproj|c:\\proyectos\\universidad\\c\u002B\u002B\\entregas\\num2\\programa2\\programa2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB2F898A-B920-44FA-ACBD-956CD4C561C2}|Programa2\\Programa2.csproj|solutionrelative:programa2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Proyectos\\Universidad\\C\u002B\u002B\\Entregas\\Num2\\Programa2\\Programa2\\Program.cs",
+              "RelativeDocumentMoniker": "Programa2\\Program.cs",
+              "ToolTip": "C:\\Proyectos\\Universidad\\C\u002B\u002B\\Entregas\\Num2\\Programa2\\Programa2\\Program.cs",
+              "RelativeToolTip": "Programa2\\Program.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T05:25:23.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
